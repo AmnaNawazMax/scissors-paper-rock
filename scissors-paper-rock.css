@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  text-align: center;
+}
+
+header {
+  height: 7rem;
+  background-color: #0d1b2a;
+  color: white;
+}
+
+h1 {
+  line-height: 7rem;
+  font-size: 4rem;
+}
+
+main {
+  height: 35vh;
+  margin-top: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.choices {
+  height: 28vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4rem;
+}
+
+.choice {
+  height: 28vh;
+  width: 28vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 11rem;
+  background-color: #adb5bd;
+  border-radius: 50%;
+}
+
+.img {
+  height: 27vh;
+  width: 27vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.score-board {
+  display: flex;
+  font-size: 3rem;
+  gap: 4rem;
+}
+
+#user-points,
+#comp-points {
+  font-size: 4rem;
+}
+
+.msg-container {
+  background-color: #0d1b2a;
+  color: white;
+  padding: 10px;
+  font-size: 3rem;
+  border-radius: 1rem;
+}
+
+/* hover  */
+
+.img:hover {
+  border: 8px solid black;
+  opacity: 1.5;
+  cursor: pointer;
+}
+
+.msg-container:hover {
+  cursor: pointer;
+}

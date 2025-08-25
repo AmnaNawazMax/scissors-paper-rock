@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scissors Paper Rock</title>
+    <link rel="stylesheet" href="scissors-paper-rock.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Scissors Paper Rock</h1>
+    </header>
+
+    <main>
+      <div class="choices">
+        <div class="choice" id="rock"><div class="img">🪨</div></div>
+        <div class="choice" id="paper"><div class="img">📄</div></div>
+        <div class="choice" id="scissors"><div class="img">✄</div></div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="score-board">
+        <div class="user-score">
+          <p id="user-points">0</p>
+          <p>You</p>
+        </div>
+
+        <div class="comp-score">
+          <p id="comp-points">0</p>
+          <p>Comp</p>
+        </div>
+      </div>
+
+      <div class="msg-container">
+        <p id="msg">Pick your move</p>
+      </div>
+    </footer>
+
+    <script src="scissors-paper-rock.js"></script>
+  </body>
+</html>
